@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    height:100vh;
+    background-size: cover;
+    background-position: center;
+   transition: background 1s ease-in-out;
+        }
+     .container-custom{
+        height:100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+     }
+     .image-container{
+        width: 100%;
+       display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 10%;
+     } 
+     img{
+        width: 150px;
+        height: 150px;
+        transition: transform 0.5s ease-in-out opacity 0.5s;
+      
+     }
+     img:hover{
+        transform: scale(1.1);
+     }
+     .btn-custom{
+        margin: 10PX;
+        padding: 10PX 25PX;
+        border-radius: 30PX;
+        font-weight: bold;
+        font-size: 1.1rem;
+     }
+/* Default theme-day*/
+body.days{
+    background-image: url(sun.jpeg);
+    color:#222;
+ 
+
+}
+body.night{
+    background-image: url(moonsstar..webp);
+    color:#fff;
+}
+
+ 
+
+/* Hide/show images smoothly*/
+#moon{
+    opacity: 0;
+}
+#sun{
+    opacity: 1;
+}
+body.night #moon{
+    opacity: 1;
+}
+body.night #sun{
+    opacity: 0;
+}
+
+#nightBtn{
+   width: 130px;
+    height: 50px;
+    border-radius: 20%;
+    font-size: 20px; 
+    padding-bottom: 50px;
+ border: none;
+  justify-content: center;
+position: relative;
+margin-top:- 20px;
+position: relative;
+margin-top:- 20px;
+
+padding-top: 30px;
+background-color: rgba(26, 255, 0, 0.418);
+      
+}  
+#dayBtn{
+  width: 130px;
+    height: 50px;
+    border-radius: 20%;
+    font-size: 20px; 
+    padding-bottom: 50px;
+ border: none;
+  justify-content: center;
+  position: relative;
+margin-top:- 20px;
+padding-top: 30px;
+background-color: rgba(47, 255, 0, 0.418);
+     
+}
+#dayBtn:hover{
+    background-color: deeppink;
+}
+#nightBtn:hover{
+    background-color: deeppink;
+}
+.button{
+    margin-left: 400px;
+    margin-top: 300px;
+    display: flex;
+}
+
+    </style>
+</head>
+<body class="days">
+    
+
+
+ <div class="container-customtext-center">
+    <div  class="image-container">
+<div class="image-container">
+
+    <img id="sun" src="sun.jpeg" alt="sun">
+    <img id="moon" src="moonsstar..webp" alt="moon">
+</div>
+  </div>     
+<div>
+<div class="button">
+<button id="dayBtn" calss="btn-btn-warning btn-custom">day mode</button>
+<button id="nightBtn"  class="btn-btn-dark btn-custom">moon mode</button>
+
+</div>
+
+ </div> 
+ <script>
+const body=document.body;
+const dayBtn=document.getElementById('dayBtn');
+const nightBtn=document.getElementById('nightBtn');
+dayBtn.addEventListener('click',()=>{
+    body.classList.add('day');
+     body.classList.remove('night');
+})
+nightBtn.addEventListener('click',()=>{
+    body.classList.add('night');
+     body.classList.remove('day');
+})
+
+ </script>  
+ 
+
+</body>
+</html>

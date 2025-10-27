@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            width: 800px;
+            height: 400px;
+            border: 1px solid black;
+            margin-left:200px;
+            margin-top: 100px;
+        }
+        .main2{
+            display: flex;
+        }
+        #sa{
+            border: 1px solid;
+            width: 200px;
+            height: 200px;
+            margin-top: 80px;
+            margin-left: 50px;
+            border-radius: 20%;
+         
+
+        }
+        #sa:hover{
+            background-color: red;
+             transform: scale(1.1);
+        }
+        #sa1{
+            border: 1px solid;
+            width: 200px;
+            height: 200px;
+            margin-top: 80px;
+            margin-left: 50px;
+            border-radius: 20%;
+          
+        }
+          #sa1:hover{
+            background-color:blue;
+             transform: scale(1.1);
+        }
+        #sa2{
+            border: 1px solid;
+            width: 200px;
+            height: 200px;
+            margin-top: 80px;
+            margin-left: 50px;
+            border-radius: 20%;
+         
+        }
+          #sa2:hover{
+            background-color:pink;
+             transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div  id="sa3" class="main">
+        <div class="main2">
+<button id="sa" onclick="red()"></button>
+<button id="sa1" onclick="blue()"></button>
+<button id="sa2" onclick="pink()"></button>
+</div>
+    </div>
+    <script>
+        function red(){
+            document.getElementById('sa').style.backgroundColor="red";
+
+            document.getElementById('sa1').style.backgroundColor="gray";
+            document.getElementById('sa2').style.backgroundColor="gray";
+            document.getElementById('sa3').style.backgroundColor="red";
+                                           
+
+        }
+         function blue(){
+            document.getElementById('sa').style.backgroundColor="gray";
+            document.getElementById('sa1').style.backgroundColor="blue";
+            document.getElementById('sa2').style.backgroundColor="gray";
+            document.getElementById('sa3').style.backgroundColor="blue";
+                                           
+
+        }
+         function pink(){
+            document.getElementById('sa').style.backgroundColor="gray";
+            document.getElementById('sa1').style.backgroundColor="gray";
+            document.getElementById('sa2').style.backgroundColor="pink";
+            document.getElementById('sa3').style.backgroundColor="pink";
+                                           
+
+        }
+    </script>
+</body>
+</html>
